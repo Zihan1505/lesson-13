@@ -1,0 +1,16 @@
+grocery = ["Milk", "Eggs", "Cookies", "Ice cream", "Oil"]
+prices = [27,37,47,57,67]
+print("=== Grocery Price Tracker ===")
+print("Items:", grocery)
+print("Prices:", prices)
+grocery.append("Salt")
+prices.append(25)
+print("After addign new item: ", grocery, prices)
+grocery.insert(2, "bread")
+prices.insert(2, 17)
+print("After inserting bread: ", grocery, prices)
+grocery.remove("Oil")
+prices.pop(3)
+print("After removing oil:", grocery, prices)
+prices.sort()
+print("Sorted prices", prices)
